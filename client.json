@@ -1,0 +1,17 @@
+{
+  "client_id": "https://sow-01.github.io/live-chart-client/client.json",
+  "client_name": "Live chart (personal)",
+  "redirect_uris": [
+    "http://localhost:5173/callback",
+    "http://127.0.0.1:5173/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "quote:read"
+}
